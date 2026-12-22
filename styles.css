@@ -108,3 +108,38 @@ a:hover,button:hover{color:var(--cyan)}
 @media(prefers-reduced-motion:reduce){
   .timeline-point.current .current-tag,.timeline-point.current .timeline-node{animation:none}
 }
+
+/* Strong green pulse for the current role */
+@keyframes currentRoleGreenPulse{
+  0%,100%{
+    color:#9dffb5;
+    border-color:#39ff78;
+    background:rgba(20,115,55,.18);
+    opacity:1;
+    text-shadow:0 0 5px #39ff78,0 0 14px #39ff78,0 0 25px #18c95b;
+    box-shadow:0 0 8px #39ff7880,0 0 20px #39ff7855,inset 0 0 9px #39ff7822;
+  }
+  50%{
+    color:#e0ffe8;
+    border-color:#a4ffb9;
+    background:rgba(30,180,75,.3);
+    opacity:1;
+    text-shadow:0 0 8px #39ff78,0 0 22px #39ff78,0 0 38px #18c95b;
+    box-shadow:0 0 14px #39ff78cc,0 0 34px #39ff7899,inset 0 0 14px #39ff7844;
+  }
+}
+.timeline-point.current .current-tag{
+  color:#9dffb5!important;
+  border-color:#39ff78!important;
+  background:rgba(20,115,55,.18)!important;
+  animation:currentRoleGreenPulse .9s ease-in-out infinite!important;
+}
+.timeline-point.current .timeline-node{
+  border-color:#39ff78!important;
+  background:#39ff78!important;
+  box-shadow:0 0 12px #39ff78,0 0 28px #18c95b!important;
+  animation:currentRoleGreenPulse .9s ease-in-out infinite!important;
+}
+@media(prefers-reduced-motion:reduce){
+  .timeline-point.current .current-tag,.timeline-point.current .timeline-node{animation:none!important}
+}
