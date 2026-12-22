@@ -419,3 +419,29 @@ a:hover,button:hover{color:var(--cyan)}
   }
   .skills>.skill-grid article:hover{transform:translateY(-3px)}
 }
+
+/* Final reset: original skills section layout */
+.skills{display:block!important;grid-template-columns:none!important;column-gap:normal!important;align-items:initial!important}
+.skills>.section-index{grid-column:auto!important}
+.skills>.section-heading{position:static!important;display:flex!important;grid-column:auto!important;grid-row:auto!important;align-self:auto!important;top:auto!important;margin:35px auto 42px!important;max-width:1160px!important}
+.skills>.section-heading h2{font-size:inherit!important;line-height:inherit!important}
+.skills>.section-heading>p{margin:0!important;max-width:350px!important}
+.skills>.skill-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;flex-direction:initial!important;width:auto!important;max-width:1160px!important;margin:0 auto!important;border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important;border-left:0!important;border-right:0!important;gap:0!important;overflow:visible!important}
+.skills>.skill-grid article,.skills>.skill-grid article+article,.skills>.skill-grid article:last-child{position:relative!important;box-sizing:border-box!important;width:auto!important;height:auto!important;min-height:290px!important;padding:25px 22px 28px 0!important;margin:0!important;border:0!important;border-right:1px solid var(--line)!important;border-radius:0!important;background:transparent!important;overflow:visible!important}
+.skills>.skill-grid article+article{padding-left:22px!important}
+.skills>.skill-grid article:last-child{border-right:0!important}
+.skills>.skill-grid article::before,.skills>.skill-grid article::after{display:none!important;content:none!important}
+.skills>.skill-grid article:hover{transform:translateY(-7px)!important;background:linear-gradient(145deg,#10203488,transparent 75%)!important;box-shadow:0 12px 28px #0003!important;border-color:var(--line)!important}
+.skills>.skill-grid .skill-symbol{font-size:32px!important;margin:28px 0 16px!important}
+.skills>.skill-grid h3{font-size:26px!important;margin:0 0 13px!important}
+.skills>.skill-grid p{font-size:12px!important;line-height:1.7!important;min-height:62px!important;margin:0 0 1em!important}
+.skills>.skill-grid small{font:9px var(--mono)!important;display:inline!important;margin:0!important}
+.skills>.skill-grid .chips{font-size:8px!important}
+@media(max-width:900px){.skills>.skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:620px){
+ .skills>.section-heading{display:block!important;margin:30px auto 25px!important}
+ .skills>.section-heading>p{margin-top:14px!important}
+ .skills>.skill-grid{grid-template-columns:1fr!important}
+ .skills>.skill-grid article,.skills>.skill-grid article+article,.skills>.skill-grid article:last-child{min-height:0!important;height:auto!important;padding:22px 0!important;border-right:0!important;border-bottom:1px solid var(--line)!important}
+ .skills>.skill-grid article:last-child{border-bottom:0!important}
+}
