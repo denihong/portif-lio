@@ -175,3 +175,18 @@ a:hover,button:hover{color:var(--cyan)}
 /* Add breathing room below the professional timeline */
 .timeline-linkedin{margin-top:28px!important}
 @media(max-width:620px){.timeline-linkedin{margin-top:22px!important}}
+
+/* LinkedIn CTA: more separation and stronger readability */
+.timeline-linkedin{
+  margin-top:52px!important;
+  font-size:11px!important;
+  letter-spacing:.12em!important;
+  line-height:1.6!important;
+  padding-bottom:7px!important;
+}
+@media(max-width:620px){
+  .timeline-linkedin{
+    margin-top:36px!important;
+    font-size:10px!important;
+  }
+}
