@@ -290,3 +290,30 @@ a:hover,button:hover{color:var(--cyan)}
  .skills>.skill-grid .skill-symbol{font-size:21px}
  .skills>.skill-grid h3{font-size:19px}
 }
+
+/* Restore original four-column skills layout */
+.skills{display:block;grid-template-columns:none;column-gap:normal;align-items:initial}
+.skills>.section-index{grid-column:auto}
+.skills>.section-heading{position:static;display:flex;grid-column:auto;grid-row:auto;align-self:auto;margin:35px auto 42px;max-width:1160px;top:auto}
+.skills>.section-heading h2{font-size:inherit;line-height:inherit}
+.skills>.section-heading>p{margin:0;max-width:350px}
+.skills>.skill-grid{display:grid;grid-template-columns:repeat(4,1fr);flex-direction:initial;max-width:1160px;width:auto;margin:0 auto;border-top:1px solid var(--line);border-bottom:1px solid var(--line);gap:0;overflow:visible}
+.skills>.skill-grid article{position:relative;width:auto;min-height:290px;padding:25px 22px 28px 0;margin:0;border:0;border-right:1px solid var(--line);border-radius:0;background:transparent;clip-path:none;overflow:visible}
+.skills>.skill-grid article+article{padding-left:22px}
+.skills>.skill-grid article:last-child{border:0}
+.skills>.skill-grid article::before,.skills>.skill-grid article::after{display:none;content:none}
+.skills>.skill-grid article:hover{transform:translateY(-7px);background:linear-gradient(145deg,#10203488,transparent 75%);box-shadow:0 12px 28px #0003;border-color:var(--line)}
+.skills>.skill-grid article:nth-child(even):hover{transform:translateY(-7px)}
+.skills>.skill-grid .skill-symbol{font-size:32px;margin:28px 0 16px}
+.skills>.skill-grid h3{font-size:26px;margin:0 0 13px}
+.skills>.skill-grid p{font-size:12px;min-height:62px;margin:0 0 1em}
+.skills>.skill-grid small{display:inline;margin:0}
+.skills>.skill-grid .chips{font-size:8px}
+@media(max-width:900px){.skills>.skill-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){
+ .skills>.section-heading{display:block;margin:30px auto 25px}
+ .skills>.section-heading>p{margin-top:14px}
+ .skills>.skill-grid{grid-template-columns:1fr}
+ .skills>.skill-grid article,.skills>.skill-grid article+article{min-height:0;padding:22px 0;border-right:0;border-bottom:1px solid var(--line)}
+ .skills>.skill-grid article:last-child{border-bottom:0}
+}
