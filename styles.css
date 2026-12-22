@@ -553,3 +553,24 @@ a:hover,button:hover{color:var(--cyan)}
     padding:16px 19px!important;
   }
 }
+
+/* Real Marketing Performance dashboard case */
+.marketing-real-case .dashboard-image-wrap{
+  width:100%;
+  aspect-ratio:1200/850;
+  overflow:hidden;
+  border:1px solid #29445c;
+  border-radius:8px;
+  background:#0b1422;
+}
+.marketing-real-case .dashboard-image{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  transition:transform .35s ease,filter .35s ease;
+}
+.marketing-real-case:hover .dashboard-image{transform:scale(1.025);filter:brightness(1.08)}
+.marketing-real-case .project-meta{padding-top:20px}
+.marketing-real-case .project-meta p{max-width:620px}
