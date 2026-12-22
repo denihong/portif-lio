@@ -538,3 +538,18 @@ a:hover,button:hover{color:var(--cyan)}
 @media(max-width:820px){
   .contact-actions{margin-left:0}
 }
+
+/* Improve contact button text readability */
+.contact-actions .contact-button{
+  font-size:12px!important;
+  letter-spacing:.1em!important;
+  line-height:1.5!important;
+  padding:18px 24px!important;
+  font-weight:700!important;
+}
+@media(max-width:620px){
+  .contact-actions .contact-button{
+    font-size:11px!important;
+    padding:16px 19px!important;
+  }
+}
