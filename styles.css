@@ -445,3 +445,13 @@ a:hover,button:hover{color:var(--cyan)}
  .skills>.skill-grid article,.skills>.skill-grid article+article,.skills>.skill-grid article:last-child{min-height:0!important;height:auto!important;padding:22px 0!important;border-right:0!important;border-bottom:1px solid var(--line)!important}
  .skills>.skill-grid article:last-child{border-bottom:0!important}
 }
+
+/* Emphasize the main heading in the Competências section */
+.skills>.section-heading h2{
+  font-size:clamp(48px,5.4vw,72px)!important;
+  line-height:1.04!important;
+  letter-spacing:-.055em!important;
+}
+@media(max-width:620px){
+  .skills>.section-heading h2{font-size:clamp(38px,10vw,50px)!important}
+}
