@@ -503,3 +503,13 @@ a:hover,button:hover{color:var(--cyan)}
  }
  .skills>.skill-grid article:last-child{border-bottom:0!important}
 }
+
+/* Increase readability of tool/technology labels in competency cards */
+.skills>.skill-grid article .chips{
+  font-size:10px!important;
+  line-height:1.9!important;
+  letter-spacing:.06em!important;
+}
+@media(max-width:900px){
+  .skills>.skill-grid article .chips{font-size:10px!important}
+}
