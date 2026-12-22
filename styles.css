@@ -93,3 +93,18 @@ a:hover,button:hover{color:var(--cyan)}
 @media(max-width:620px){.timeline-point:hover .timeline-node{transform:scale(1.2)}.timeline-point:hover .timeline-entry{transform:translateY(-2px)}.timeline-point.current:hover .timeline-node{transform:scale(1.12)}}
 @media(hover:none){a:hover,button:hover,.skill-grid article:hover,.project-grid>article:hover,.dashboard:hover,.portrait img:hover,.education:hover,.timeline-point:hover .timeline-entry,.contact-button:hover{transform:none;box-shadow:none;filter:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Subtle pulse for current role */
+@keyframes currentRolePulse{
+  0%,100%{opacity:1;text-shadow:0 0 5px #42d8e766;box-shadow:0 0 0 0 #42d8e700}
+  50%{opacity:.55;text-shadow:0 0 13px #42d8e7;box-shadow:0 0 12px 2px #42d8e733}
+}
+.timeline-point.current .current-tag{
+  animation:currentRolePulse 1.5s ease-in-out infinite;
+}
+.timeline-point.current .timeline-node{
+  animation:currentRolePulse 1.8s ease-in-out infinite;
+}
+@media(prefers-reduced-motion:reduce){
+  .timeline-point.current .current-tag,.timeline-point.current .timeline-node{animation:none}
+}
