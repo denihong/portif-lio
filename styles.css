@@ -455,3 +455,51 @@ a:hover,button:hover{color:var(--cyan)}
 @media(max-width:620px){
   .skills>.section-heading h2{font-size:clamp(38px,10vw,50px)!important}
 }
+
+/* Equalize all four competency cards */
+.skills>.skill-grid{
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  align-items:stretch!important;
+}
+.skills>.skill-grid article,
+.skills>.skill-grid article+article,
+.skills>.skill-grid article:last-child{
+  box-sizing:border-box!important;
+  width:100%!important;
+  min-width:0!important;
+  min-height:290px!important;
+  height:290px!important;
+  padding:25px 20px 28px!important;
+  margin:0!important;
+  border:0!important;
+  border-right:1px solid var(--line)!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-start!important;
+}
+.skills>.skill-grid article:last-child{border-right:0!important}
+.skills>.skill-grid article h3{
+  min-height:57px!important;
+  margin:0 0 13px!important;
+}
+.skills>.skill-grid article p{
+  min-height:62px!important;
+  margin:0 0 12px!important;
+  width:100%!important;
+}
+.skills>.skill-grid article .chips{
+  margin-top:auto!important;
+  width:100%!important;
+  overflow-wrap:anywhere!important;
+}
+@media(max-width:900px){
+ .skills>.skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .skills>.skill-grid article,.skills>.skill-grid article+article,.skills>.skill-grid article:last-child{height:290px!important}
+}
+@media(max-width:620px){
+ .skills>.skill-grid{grid-template-columns:1fr!important}
+ .skills>.skill-grid article,.skills>.skill-grid article+article,.skills>.skill-grid article:last-child{
+   height:auto!important;min-height:260px!important;border-right:0!important;border-bottom:1px solid var(--line)!important;
+ }
+ .skills>.skill-grid article:last-child{border-bottom:0!important}
+}
