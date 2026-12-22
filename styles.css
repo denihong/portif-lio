@@ -190,3 +190,7 @@ a:hover,button:hover{color:var(--cyan)}
     font-size:10px!important;
   }
 }
+
+/* Move timeline heading and subtitle upward */
+.timeline-intro{margin-top:-34px!important}
+@media(max-width:620px){.timeline-intro{margin-top:-22px!important}}
