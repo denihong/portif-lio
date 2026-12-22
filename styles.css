@@ -155,3 +155,19 @@ a:hover,button:hover{color:var(--cyan)}
 @media(max-width:820px){
   .contact>.contact-button{margin-left:0}
 }
+
+/* Improve timeline readability */
+.timeline-entry time{font-size:clamp(16px,1.55vw,21px)!important}
+.timeline-entry h3{font-size:clamp(12px,1.12vw,15px)!important}
+.timeline-entry p{font-size:clamp(11px,1vw,14px)!important;line-height:1.5}
+.timeline-company-detail{font-size:.86em!important}
+@media(max-width:900px){
+ .timeline-entry time{font-size:16px!important}
+ .timeline-entry h3{font-size:12px!important}
+ .timeline-entry p{font-size:11px!important}
+}
+@media(max-width:620px){
+ .timeline-entry time{font-size:19px!important}
+ .timeline-entry h3{font-size:14px!important}
+ .timeline-entry p{font-size:12px!important}
+}
