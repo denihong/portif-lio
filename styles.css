@@ -55,3 +55,11 @@
 .timeline-point.current .timeline-entry{display:flex;flex-direction:column;align-items:flex-start}
 .timeline-point.current .current-tag{position:static;display:inline-flex;align-items:center;transform:none;left:auto;bottom:auto;margin:0 0 6px;padding:3px 9px;border:1px solid var(--cyan);border-radius:20px;color:var(--cyan);font:500 8px var(--mono);letter-spacing:.08em;white-space:nowrap}
 @media(max-width:620px){.timeline-point.current .current-tag{margin:0 0 5px}}
+
+/* Timeline visual refinements */
+.career-timeline-section{background:transparent!important;background-image:none!important;box-shadow:none!important}
+.about-grid+.career-timeline-section{background:transparent!important}
+.timeline-point.current .current-tag{top:calc(50% - 113px);bottom:auto;z-index:3;white-space:nowrap}
+.timeline-entry h3 .timeline-company-detail{display:block;color:var(--muted);font:500 .82em/1.35 var(--sans);margin-top:2px}
+@media(max-width:900px){.timeline-point.current .current-tag{top:calc(50% - 100px);bottom:auto}}
+@media(max-width:620px){.timeline-point.current .current-tag{position:static;top:auto;bottom:auto;display:inline-block;margin:0 0 5px}}
