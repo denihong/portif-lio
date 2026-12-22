@@ -49,3 +49,9 @@
 .timeline-linkedin{font-size:8px;margin-top:0}
 @media(max-width:900px){.horizontal-timeline{height:255px}.timeline-entry time{font-size:13px}.timeline-entry h3{font-size:10px}.timeline-entry p{font-size:9px}.timeline-stem{height:35px}.timeline-point.above .timeline-stem{top:calc(50% - 42px)}.timeline-point.below .timeline-stem{top:calc(50% + 7px)}.timeline-point.above .timeline-entry{bottom:calc(50% + 49px)}.timeline-point.below .timeline-entry{top:calc(50% + 49px)}.current-tag{bottom:calc(50% + 90px)}}
 @media(max-width:620px){.career-timeline-section{margin-top:38px}.timeline-intro h2{font-size:28px}.horizontal-timeline{height:auto;margin-top:18px;padding-left:25px}.timeline-track{border-left-width:3px}.timeline-point{min-height:82px;padding:0 0 15px 18px}.timeline-node{left:-18px;top:4px;width:13px;height:13px}.timeline-entry time{font-size:17px}.timeline-entry h3{font-size:13px}.timeline-entry p{font-size:11px}.timeline-point.current .timeline-node{width:15px;height:15px}.current-tag{font-size:8px;margin-bottom:5px}.timeline-linkedin{margin-top:2px}}
+
+/* Final refinements: transparent timeline and non-overlapping current label */
+.career-timeline-section,.career-timeline-section .horizontal-timeline{background:transparent!important;background-color:transparent!important;background-image:none!important;box-shadow:none!important}
+.timeline-point.current .timeline-entry{display:flex;flex-direction:column;align-items:flex-start}
+.timeline-point.current .current-tag{position:static;display:inline-flex;align-items:center;transform:none;left:auto;bottom:auto;margin:0 0 6px;padding:3px 9px;border:1px solid var(--cyan);border-radius:20px;color:var(--cyan);font:500 8px var(--mono);letter-spacing:.08em;white-space:nowrap}
+@media(max-width:620px){.timeline-point.current .current-tag{margin:0 0 5px}}
