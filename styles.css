@@ -194,3 +194,7 @@ a:hover,button:hover{color:var(--cyan)}
 /* Move timeline heading and subtitle upward */
 .timeline-intro{margin-top:-34px!important}
 @media(max-width:620px){.timeline-intro{margin-top:-22px!important}}
+
+/* Increase breathing room between timeline intro and milestones */
+.horizontal-timeline{margin-top:34px!important}
+@media(max-width:620px){.horizontal-timeline{margin-top:26px!important}}
